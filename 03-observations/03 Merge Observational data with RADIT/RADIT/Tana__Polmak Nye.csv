@@ -1,0 +1,2 @@
+Date,River,Station,Lon,Lat,Discharge_Station,Discharge_Upper_Station,Discharge_Lower_Station,Source_Discharge,Discharge_Estuary,Discharge_Upper_Estuary,Discharge_Lower_Estuary
+2023-12-31,Tana,Polmak Nye,28.0162,70.0703,69.8,162.41,44.03,Interpolated,69.8,162.41,44.03
